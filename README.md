@@ -2,7 +2,7 @@
 - This is a scheduler that can create weekly schedules of classes, which might have single or multiple sections, without collisions.
 - The generated schedules are displayed in a color-coded weekly calendar. Use the Previous and Next buttons to browse possible combinations.
 
-##Demo
+## Demo
 
 
 https://github.com/user-attachments/assets/9ac498b4-55c5-44ed-8795-1d516fd27eee

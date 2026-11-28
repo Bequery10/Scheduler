@@ -3,8 +3,8 @@
 - The generated schedules are displayed in a color-coded weekly calendar. Use the Previous and Next buttons to browse possible combinations.
 
 ##Demo
-https://github.com/user-attachments/assets/b0dae150-5546-42e7-af96-3e803b0b28d2
 
+<video src="https://github.com/Bequery10/Scheduler/blob/master/demo.mov" controls width="600"></video>
 ---
 - It sorts the schedules based on descending empty weekdays and ascending late classes
 - Is uses 24-hour clock system.

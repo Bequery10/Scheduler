@@ -2,13 +2,7 @@
 - This is a scheduler that can create weekly schedules of classes, which might have single or multiple sections, without collisions.
 - The generated schedules are displayed in a color-coded weekly calendar. Use the Previous and Next buttons to browse possible combinations.
 
-
-<video src="https://github.com/Bequery10/Scheduler/blob/master/demo.mov" controls width="600"></video>
-
-
-
 https://github.com/user-attachments/assets/b0dae150-5546-42e7-af96-3e803b0b28d2
-
 
 ---
 - It sorts the schedules based on descending empty weekdays and ascending late classes

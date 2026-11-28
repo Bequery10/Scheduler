@@ -4,7 +4,10 @@
 
 ##Demo
 
-<video src="https://github.com/Bequery10/Scheduler/blob/master/demo.mov" controls width="600"></video>
+
+https://github.com/user-attachments/assets/9ac498b4-55c5-44ed-8795-1d516fd27eee
+
+
 ---
 - It sorts the schedules based on descending empty weekdays and ascending late classes
 - Is uses 24-hour clock system.

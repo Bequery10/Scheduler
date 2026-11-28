@@ -3,7 +3,7 @@
 - The generated schedules are displayed in a color-coded weekly calendar. Use the Previous and Next buttons to browse possible combinations.
 
 
-Uploading Screen Recording 2026-11-28 at 20.00.46.mov…
+<video src="https://github.com/Bequery10/Scheduler/blob/master/Screen%20Recording%202026-11-28%20at%2020.00.46.mov" controls width="600"></video>
 
 
 ---

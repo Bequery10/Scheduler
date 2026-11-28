@@ -3,7 +3,9 @@
 - The generated schedules are displayed in a color-coded weekly calendar. Use the Previous and Next buttons to browse possible combinations.
 
 
-![Demo]("Screen Recording 2026-11-28 at 20.00.46.mov")
+Uploading Screen Recording 2026-11-28 at 20.00.46.mov…
+
+
 ---
 - It sorts the schedules based on descending empty weekdays and ascending late classes
 - Is uses 24-hour clock system.
